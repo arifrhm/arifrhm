@@ -1,10 +1,11 @@
 <div align="center">
 
 # Hi there, I'm Arif Rahman 👋
-### Software Engineer | Backend & Distributed Systems
+### Senior Software Engineer | Backend & Distributed Systems
 
-[![Website](https://img.shields.io/badge/Portfolio-arifrahman.biz.id-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arifrahman.biz.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arif%20Rahman-0A66C2?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi40NiAxMC45djguMzdIOS4yNVYxMC45SDYuNDZNNy44NiA2LjVhMS42MyAxLjYzIDAgMCAwLTEuNjMgMS42M2MwIC45LjczIDEuNjMgMS42MyAxLjYzLjkgMCAxLjYzLS43MyAxLjYzLTEuNjMgMC0uOS0uNzMtMS42My0xLjYzLTEuNjNaIi8%2BPC9zdmc%2B)](https://www.linkedin.com/in/arif-rahman-rhm/)
+[![Status](https://img.shields.io/badge/Status-Available%20for%20Remote%20Contract-10B981?style=for-the-badge)](mailto:arif.rahman.rhm@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-arifrahman.biz.id-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arifrahman.biz.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-arifrahmanrhm-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arifrahmanrhm/)
 [![Email](https://img.shields.io/badge/Email-arif.rahman.rhm%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arif.rahman.rhm@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%40arifrhm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arifrhm)
 
@@ -12,17 +13,18 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 About Me & Engineering Impact
 
-Software Engineer with experience building backend services, distributed systems, and developer tooling.
+Senior Software Engineer with 4+ years of production experience building high-throughput backend services, distributed systems, and AI-driven platforms.
 
-- 🛠️ **Primary Stack:** Go, TypeScript / Node.js, Python, PostgreSQL, Docker
-- 🎯 **Focus Areas:** Distributed systems, microservices, reliable background workers, and automated testing
-- 📦 **Open Source:** Contributing bug fixes, integration improvements, and test coverage to upstream projects
+- 🚀 **Proven Production Velocity:** Shipped **284+ merged PRs across 10 enterprise deployments** in 9 months as an independent contractor (Conversational & Voice AI, RAG Knowledge Bases, Salesforce/SAP B1 integrations).
+- ⚡ **High-Throughput Optimization:** Improved concurrent Go application throughput by **up to 109×**, reduced active goroutines by **63%**, and sustained **2,868 RPS** under high-load stress testing.
+- 📦 **Open Source Contributor:** Actively contributing fixes, concurrency improvements, and test coverage to upstream projects including Apache Airflow, ByteDance, and distributed databases.
+- 🎯 **Availability:** Open for **Independent Contractor (Full-time / Fractional Remote)** roles with international teams (US, EU, Singapore, APAC).
 
 ---
 
-### 🔨 Merged Open Source Contributions
+### 🔨 Merged Upstream Open Source Contributions
 
 | Project | Pull Request | What I Contributed |
 | :--- | :--- | :--- |
