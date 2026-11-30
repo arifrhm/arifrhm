@@ -19,7 +19,7 @@ Senior Software Engineer with 4+ years of production experience building high-th
 
 - 🚀 **Proven Production Velocity:** Shipped **284+ merged PRs across 10 enterprise deployments** in 9 months as an independent contractor (Conversational & Voice AI, RAG Knowledge Bases, Salesforce/SAP B1 integrations).
 - ⚡ **High-Throughput Optimization:** Improved concurrent Go application throughput by **up to 109×**, reduced active goroutines by **63%**, and sustained **2,868 RPS** under high-load stress testing.
-- 📦 **Open Source Contributor:** Actively contributing fixes, concurrency improvements, and test coverage to upstream projects including Apache Airflow, ByteDance, and distributed databases.
+- 📦 **Open Source Contributor:** Actively contributing fixes, concurrency improvements, and test coverage to upstream projects including Apache Airflow, ByteDance, pg-sharding SPQR, and misterdownloadmanager.
 - 🎯 **Availability:** Open for **Independent Contractor (Full-time / Fractional Remote)** roles with international teams (US, EU, Singapore, APAC).
 
 ---
