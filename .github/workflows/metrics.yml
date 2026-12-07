@@ -34,11 +34,6 @@ jobs:
           plugin_followup: yes
           plugin_followup_sections: repositories
 
-          # Languages breakdown
-          plugin_languages: yes
-          plugin_languages_ignored: html, css, dockerfile
-          plugin_languages_details: bytes-size, percentage
-
           # Most starred & recent activity
           plugin_stars: yes
           plugin_stars_limit: 3
