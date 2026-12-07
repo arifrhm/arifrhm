@@ -23,6 +23,8 @@ jobs:
 
           # Base config
           base: header, activity, community, repositories, metadata
+          repositories: 400
+          repositories_forks: no
 
           # Commit activity calendar
           plugin_isocalendar: yes
